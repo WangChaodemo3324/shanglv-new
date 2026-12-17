@@ -1,0 +1,2 @@
+# Preserve the exact bytes checked by the ChinaTravel dataset manifest.
+/tests/eval/datasets/chinatravel/raw/*.csv -text
